@@ -73,7 +73,8 @@ Verified with FabFilter Pro-Q 3. Cubase offers this right-click option for VST 3
 ## The profile is missing or the View keys do nothing
 
 - The bundled profiles are installed when the plugin is installed from a `.streamDeckPlugin` file (later also from the Elgato Marketplace); the Stream Deck app asks you to confirm.
-- A profile imported by hand (double-clicking a `.streamDeckProfile`) is a plain copy: the keys work, but the **◀ View / View ▶** keys cannot switch its pages. Remove it and reinstall the plugin package to get the plugin-owned profile.
+- A profile imported by hand (double-clicking a `.streamDeckProfile`) or a duplicated profile is a plain copy: the keys work, but the **◀ View / View ▶** keys cannot switch its pages. Remove it and reinstall the plugin package to get the plugin-owned profile.
+- Make sure the DAWDeck profile for your device is the active one (profile list at the top of the Stream Deck app, e.g. *DAWDeck MK.2* for the 15-key Stream Deck). In your own profiles, use Stream Deck's built-in **Next Page** action instead of the DAWDeck View keys.
 
 ---
 
@@ -87,6 +88,7 @@ Verified with FabFilter Pro-Q 3. Cubase offers this right-click option for VST 3
 | Both meter bars move identically | Mono tracks always mirror one level to both bars. On Cubase builds without the per-channel meter API (present in Cubase 14 and 15), DAWDeck shows the summed level on both bars. |
 | Umlauts and other special characters in track names show as `?` | Names are transferred as plain ASCII over MIDI. |
 | Track names are cut after ~10 characters on meter keys | The 96×96 key has room for about 10 characters. |
+| The meter moves much less than the MixConsole meter | The Cubase/Nuendo script is outdated. Current versions draw the meters on a dB scale like the MixConsole; reinstall the script in the Setup Assistant (**Install / Update Script**) and reload scripts in Cubase/Nuendo. |
 | Control Room keys need Control Room to be enabled | Enable it in **Studio → Audio Connections → Control Room**. |
 | **Monitor C/D** or **Cue 3/4** do nothing | Those keys address the third and fourth monitor/cue channel. Add them in **Studio → Audio Connections → Control Room**; with fewer channels the keys have no target. |
 | **Downmix 1–4** light follows your last key press only | Cubase does not report the active downmix preset to scripts. The key shows the preset you last selected from the Stream Deck. |

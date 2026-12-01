@@ -4,6 +4,14 @@ All notable changes to DAWDeck. Versions follow the Stream Deck manifest (`major
 
 ## Unreleased
 
+### Beta feedback (Nuendo, Stream Deck MK.2)
+- **Meters** use a dB scale like the MixConsole: a track around −20 dBFS now fills about half the meter instead of ~10 %. Reinstall the Cubase/Nuendo script after updating (Setup Assistant → *Install / Update Script*).
+- **Long press** on Transport keys: any transport function as a second function (e.g. Play → hold for Cycle or Stop), shown as `HOLD:…` on the key. With a long-press function set, the short press fires on release.
+- **Long press** on Channel Meter keys toggles Solo or Mute of the metered channel; soloed channels show a `SOLO` badge.
+- **Master / Stereo Out**: pressing a Master meter key selects the Master; Channel Control can target the Master (Mute, `e · FX/EQ`). Cubase & Nuendo only.
+- **Quick Controls**: Toggle function (one press switches e.g. a Hi Cut on/off), larger text on the value keys, selectable key color.
+- **Page Navigation**: clearer explanation in the key settings and in the [installation guide](INSTALLATION.md#using-the-profiles-and-keys).
+
 ### New: DAWDeck for Yamaha CC1 (beta, experimental)
 - Standalone desktop app for Windows and macOS (Apple Silicon) that drives the Yamaha CC1 directly over USB. No Stream Deck and no Yamaha ControlCenter needed.
 - Works with Cubase & Nuendo, REAPER and Ableton Live: 12 LCD keys with DAWDeck pages, motorized fader on the selected track with Param-Ride (hold W), pan, Quick Controls, AI knob (AI / Lock / Jog), automation read/write, track select and jog, plus a 60-second calibration.
