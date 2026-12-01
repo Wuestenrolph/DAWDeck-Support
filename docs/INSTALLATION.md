@@ -19,7 +19,7 @@ Setting up DAWDeck takes about five minutes. You need two virtual MIDI ports, th
 
 > **Stream Deck +:** the profile pre-fills the keys. For Quick Controls on the dials, open the last page (*Quick Controls*), drag the **Quick Control Dial** action from the DAWDeck category onto each of the four dials — no further settings needed.
 
-> The profile only works with the View keys (page navigation) when it was installed this way. Importing a `.streamDeckProfile` file by hand creates a copy the plugin cannot navigate.
+> The profile only works with the View keys (page navigation) when it was installed this way. Importing a `.streamDeckProfile` file by hand or duplicating the profile creates a copy the plugin cannot navigate. See [Using the profiles and keys](#using-the-profiles-and-keys).
 
 ---
 
@@ -77,6 +77,22 @@ The names must match exactly:
 - Open a plug-in window in Cubase, click into it, and go to the **Quick Controls** page: the keys show its parameter names and values. For third-party plug-ins, pick the parameters you want with a right-click → **Add '…' to Quick Controls** (see [TROUBLESHOOTING.md](TROUBLESHOOTING.md#quick-controls-show-the-wrong-parameters-of-a-plug-in)).
 
 Something not working? See [TROUBLESHOOTING.md](TROUBLESHOOTING.md).
+
+---
+
+## Using the profiles and keys
+
+**Pages (View keys).** Each DAWDeck profile has 4–5 pages: 1 Tracking & Punch, 2 Quick-Marker & Nav, 3 Takes, Lanes & Comping, 4 Mixer & Control Room (XL: 5 Plugins & Channel Strip) plus a Quick Controls page. The **◀ / ▶ View keys** in the bottom row switch pages; hold a View key (~0.4 s) to jump straight to its long-press page, for example the Mixer. The View keys only work inside the DAWDeck profile installed with the plugin: pick it in the profile list at the top of the Stream Deck app (*DAWDeck MK.2* for the 15-key Stream Deck, and so on). In a duplicated or self-made profile they do nothing, because Stream Deck only lets a plugin switch its own profiles; use Stream Deck's built-in **Next Page** action there. To change the layout, edit the keys inside the DAWDeck profile.
+
+**Long press.** Transport keys and Channel Meter keys can run a second function when held for ~0.4 s (setting *Long Press* in the key's settings):
+- Transport: any transport function, for example Play → hold for Cycle on/off or Stop. The key shows `HOLD:CYCLE`. With a long-press function set, the short press fires when you release the key.
+- Channel Meter: hold to toggle **Solo** or **Mute** of the metered channel, a short press still selects the channel and clears the clip indicator. Soloed channels show a yellow `SOLO` badge.
+
+**Master / Stereo Out.** A press on a Master meter key selects the Master in the MixConsole. The Channel Control action has *Master / Stereo Out* as target with **Mute** and **e · FX/EQ** (Channel Settings); Rec, Monitor, Solo and VSTi do not exist on output channels. *(Cubase & Nuendo only.)*
+
+**Quick Controls.** Besides the value display and ▲/▼, a Quick Control key can be a **Toggle**: a press drives the parameter to its maximum when it is below 50 %, otherwise to its minimum, so on/off switches such as a Hi Cut flip with one press. The key color is selectable (*Key Color*, Auto = track color or blue for Focus).
+
+**Meters.** The meters use a dB scale like the MixConsole (−6 dB ≈ 7/8 of the meter, −20 dB ≈ half). After updating, reinstall the Cubase/Nuendo script (see *Updating*).
 
 ---
 
