@@ -15,18 +15,18 @@ Help, documentation and issue tracking for **DAWDeck**, the Elgato Stream Deck p
 
 ## Download the free beta
 
-Current version: **v1.0.0-beta.2**. Click the file for your DAW, then double-click the downloaded file to install it in the Stream Deck app.
+Current version: **v1.0.0-beta.3**. Click the file for your DAW, then double-click the downloaded file to install it in the Stream Deck app.
 
 | I use… | Download |
 |---|---|
-| **Cubase or Nuendo** | [DAWDeck-for-Cubase-Nuendo-v1.0.0-beta.2.streamDeckPlugin](https://github.com/Wuestenrolph/DAWDeck-Support/releases/download/v1.0.0-beta.2/DAWDeck-for-Cubase-Nuendo-v1.0.0-beta.2.streamDeckPlugin) |
-| **REAPER** | [DAWDeck-for-REAPER-v1.0.0-beta.2.streamDeckPlugin](https://github.com/Wuestenrolph/DAWDeck-Support/releases/download/v1.0.0-beta.2/DAWDeck-for-REAPER-v1.0.0-beta.2.streamDeckPlugin) |
-| **Ableton Live** | [DAWDeck-for-Ableton-Live-v1.0.0-beta.2.streamDeckPlugin](https://github.com/Wuestenrolph/DAWDeck-Support/releases/download/v1.0.0-beta.2/DAWDeck-for-Ableton-Live-v1.0.0-beta.2.streamDeckPlugin) |
-| **Yamaha CC1** (no Stream Deck) | [Windows installer](https://github.com/Wuestenrolph/DAWDeck-Support/releases/download/v1.0.0-beta.2/DAWDeck-for-Yamaha-CC1-v1.0.0-beta.2-Windows-Setup.exe) · [macOS (Apple Silicon)](https://github.com/Wuestenrolph/DAWDeck-Support/releases/download/v1.0.0-beta.2/DAWDeck-for-Yamaha-CC1-v1.0.0-beta.2-macOS-AppleSilicon.dmg) · [DAW scripts](https://github.com/Wuestenrolph/DAWDeck-Support/releases/download/v1.0.0-beta.2/DAWDeck-for-Yamaha-CC1-v1.0.0-beta.2-DAW-Scripts.zip) |
+| **Cubase or Nuendo** | [DAWDeck-for-Cubase-Nuendo-v1.0.0-beta.3.streamDeckPlugin](https://github.com/Wuestenrolph/DAWDeck-Support/releases/download/v1.0.0-beta.3/DAWDeck-for-Cubase-Nuendo-v1.0.0-beta.3.streamDeckPlugin) |
+| **REAPER** | [DAWDeck-for-REAPER-v1.0.0-beta.3.streamDeckPlugin](https://github.com/Wuestenrolph/DAWDeck-Support/releases/download/v1.0.0-beta.3/DAWDeck-for-REAPER-v1.0.0-beta.3.streamDeckPlugin) |
+| **Ableton Live** | [DAWDeck-for-Ableton-Live-v1.0.0-beta.3.streamDeckPlugin](https://github.com/Wuestenrolph/DAWDeck-Support/releases/download/v1.0.0-beta.3/DAWDeck-for-Ableton-Live-v1.0.0-beta.3.streamDeckPlugin) |
+| **Yamaha CC1** (no Stream Deck) | [Windows installer](https://github.com/Wuestenrolph/DAWDeck-Support/releases/download/v1.0.0-beta.3/DAWDeck-for-Yamaha-CC1-v1.0.0-beta.3-Windows-Setup.exe) · [macOS (Apple Silicon)](https://github.com/Wuestenrolph/DAWDeck-Support/releases/download/v1.0.0-beta.3/DAWDeck-for-Yamaha-CC1-v1.0.0-beta.3-macOS-AppleSilicon.dmg) · [DAW scripts](https://github.com/Wuestenrolph/DAWDeck-Support/releases/download/v1.0.0-beta.3/DAWDeck-for-Yamaha-CC1-v1.0.0-beta.3-DAW-Scripts.zip) |
 
 All versions and release notes: [Releases](../../releases). DAWDeck is not on the Elgato Marketplace yet; during the beta it is only available here.
 
-> Please don't re-upload the files; link to this page instead. Free to use during the beta, also commercially ([license](https://github.com/Wuestenrolph/DAWDeck-Support/releases/download/v1.0.0-beta.2/LICENSE.txt)).
+> Please don't re-upload the files; link to this page instead. Free to use during the beta, also commercially ([license](https://github.com/Wuestenrolph/DAWDeck-Support/releases/download/v1.0.0-beta.3/LICENSE.txt)).
 
 ---
 
